@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Cunha MMA - Quiz</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="quiz-page">
+
+<div class="nav">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="classes.html">Classes</a>
+  <a href="contact.html">Contact</a>
+  <a href="quiz.html">Quiz</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="resources.html">Resources</a>
+</div>
+
+<div class="quiz-box">
+  <h1 style="text-align: center;">Cunha MMA Quiz</h1>
+  
+  <div class="question">
+    <h3>1. Does Cunha MMA offer boxing? Y/N</h3>
+    <input type="text" id="answer1" style="width: 100px; padding: 5px;">
+  </div>
+
+  <div class="question">
+    <h3>2. Which does NOT belong in Muay Thai?</h3>
+    <input type="checkbox" name="q2" value="punching"> Punching<br>
+    <input type="checkbox" name="q2" value="kicking"> Kicking<br>
+    <input type="checkbox" name="q2" value="elbowing"> Elbowing<br>
+    <input type="checkbox" name="q2" value="knees"> Knees<br>
+    <input type="checkbox" name="q2" value="headbutts"> Headbutts<br>
+    <input type="checkbox" name="q2" value="biting"> Biting<br>
+  </div>
+
+  <div class="question">
+    <h3>3. Who is our Gi coach?</h3>
+    <input type="radio" name="q3" value="andre"> Andre Cunha<br>
+    <input type="radio" name="q3" value="sergio"> Sergio Cunha<br>
+    <input type="radio" name="q3" value="jon"> Jon Ortiz<br>
+  </div>
+
+  <div class="question">
+    <h3>4. What city are we located in?</h3>
+    <input type="radio" name="q4" value="marietta"> Marietta<br>
+    <input type="radio" name="q4" value="kennesaw"> Kennesaw<br>
+    <input type="radio" name="q4" value="smyrna"> Smyrna<br>
+    <input type="radio" name="q4" value="austell"> Austell<br>
+  </div>
+
+  <div class="question">
+    <h3>5. Is everybody welcome to train here?</h3>
+    <input type="radio" name="q5" value="yes"> Yes<br>
+    <input type="radio" name="q5" value="no"> No<br>
+  </div>
+
+  <div style="text-align: center;">
+    <button onclick="checkAnswers()">Submit Answers</button>
+    <button onclick="resetQuiz()">Try Again</button>
+  </div>
+
+  <div class="results" id="results">
+    <h2>Your Results:</h2>
+    <div id="score"></div>
+    <div id="details"></div>
+  </div>
+</div>
+
+<div class="footer">
+  <p>&copy; 2025 Cunha MMA. All Rights Reserved.</p>
+</div>
+
+<!--  JavaScript Link-->
+<script src="script.js"></script>
+
+</body>
+</html>
